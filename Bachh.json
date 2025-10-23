@@ -1,0 +1,33 @@
+{
+  "name": "Bachh",
+  "subtitle": "Repo bachdz",
+  "description": ":D",
+  "iconURL": "https://i.imgur.com/pqIZoZo.jpeg",
+  "website": "https://archive.org/details/@t_b_ch697/uploads",
+  "patreonURL": "https://patreon.com/altstudio",
+  "tintColor": "#847775",
+  "featuredApps": [
+    "p3.xyz.yyyue.esign"
+  ],
+  "apps": [
+    {
+      "name": "Esign",
+      "bundleIdentifier": "p3.xyz.yyyue.esign",
+      "marketplaceID": "00000001",
+      "developerName": "Esign ",
+      "subtitle": "Esign 5.0.2",
+      "localizedDescription": "Sign .IPA files and more...",
+      "iconURL": "https://archive.org/download/1a-1d-60b-4078df-78fd-574dae-8dfaf-47f-8/1a1d60b4078df78fd574dae8dfaf47f8.png",
+      "tintColor": "#847775",
+      "category": "other",
+      "screenshots": [],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "patreon": {}
+    }
+  ],
+  "news": []
+}
